@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://verdeatjoochiatadmin.showflat.com.sg/sitemap.xml
